@@ -1,0 +1,49 @@
+# Project Images
+
+This directory should contain the following images for the sample projects:
+
+## Required Images:
+
+1. **project1.jpg** - E-Commerce Platform
+   - Recommended size: 800x600px
+   - Should show an e-commerce website interface
+   - Format: JPG, PNG, or WebP
+
+2. **project2.jpg** - Task Management App
+   - Recommended size: 800x600px
+   - Should show a task management interface
+   - Format: JPG, PNG, or WebP
+
+3. **project3.jpg** - Portfolio Website
+   - Recommended size: 800x600px
+   - Should show a portfolio website
+   - Format: JPG, PNG, or WebP
+
+## Image Guidelines:
+
+- **Size**: 800x600px (4:3 aspect ratio)
+- **Format**: JPG, PNG, or WebP
+- **Quality**: High quality, optimized for web
+- **Content**: Screenshots or mockups of the projects
+- **Naming**: Use descriptive names matching the project titles
+
+## Free Image Resources:
+
+- [Unsplash](https://unsplash.com/) - Free high-quality photos
+- [Pexels](https://www.pexels.com/) - Free stock photos
+- [Pixabay](https://pixabay.com/) - Free images and illustrations
+
+## Image Optimization:
+
+For better performance, consider:
+- Using WebP format for modern browsers
+- Compressing images to reduce file size
+- Creating responsive image variants
+- Using lazy loading (already implemented)
+
+## Upload Instructions:
+
+1. Upload your project images to this directory
+2. Update the image URLs in the admin panel
+3. Ensure proper file permissions (644)
+4. Test that images load correctly on the website

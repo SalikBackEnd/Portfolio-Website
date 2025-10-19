@@ -1,0 +1,66 @@
+# Sensitive configuration files
+src/includes/config.php
+
+# Database files
+*.sql
+*.db
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules (if any)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Composer files (if any)
+vendor/
+composer.lock
+
+# Cache files
+cache/
+tmp/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Backup files
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# XAMPP specific
+xampp/
+
+# Upload directories (if you have file uploads)
+uploads/
+files/
+
+# Error logs
+error_log
+php_errors.log
